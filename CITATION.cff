@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use SOBRI-RT in research, please cite it using this metadata."
+title: "SOBRI-RT: Simple Omics Batch Runner Interface for Radiation Oncology"
+authors:
+  - family-names: "Maulana"
+    given-names: "Muhammad Sobri"
+version: "0.1.0"
+license: "MIT"

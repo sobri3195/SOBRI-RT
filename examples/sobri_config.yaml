@@ -1,0 +1,4 @@
+project_name: example_rt_project
+patient_id: patient_id
+research_only: true
+disclaimer: "SOBRI is intended for research and workflow automation only. It is not intended for diagnosis, treatment planning, clinical decision-making, or patient care."

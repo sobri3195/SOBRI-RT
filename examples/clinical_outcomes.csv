@@ -1,0 +1,6 @@
+patient_id,age,sex,cancer_site,total_dose_gy,fractions,radiation_pneumonitis,local_control
+P001,62,F,lung,60,30,0,1
+P002,71,M,lung,66,33,1,1
+P003,55,F,breast,50,25,0,1
+P004,64,M,head-neck,70,35,0,0
+P005,59,F,pelvis,54,27,0,1

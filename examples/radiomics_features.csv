@@ -1,0 +1,6 @@
+patient_id,firstorder_mean,firstorder_entropy,glcm_contrast,glcm_correlation
+P001,102.4,3.21,1.14,0.82
+P002,98.7,3.45,1.28,0.79
+P003,110.2,2.98,0.94,0.86
+P004,120.5,3.76,1.52,0.74
+P005,105.8,3.12,1.08,0.84
